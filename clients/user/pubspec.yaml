@@ -1,0 +1,16 @@
+name: timetable_user
+description: University timetable for students and teachers
+publish_to: none
+version: 1.0.0+1
+environment:
+  sdk: '>=3.8.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  timetable_ui:
+    path: ../timetable_ui
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+flutter:
+  uses-material-design: true

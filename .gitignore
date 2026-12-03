@@ -1,0 +1,10 @@
+.tools/
+.local/
+build/
+dist/
+.dart_tool/
+.flutter-plugins-dependencies
+.packages
+**/windows/flutter/ephemeral/
+**/android/local.properties
+*.user

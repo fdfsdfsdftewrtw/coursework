@@ -1,0 +1,34 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Собрать сервер и Windows-клиенты",
+      "type": "process",
+      "command": "powershell.exe",
+      "args": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "${workspaceFolder}/scripts/build.ps1"],
+      "group": {"kind": "build", "isDefault": true},
+      "problemMatcher": ["$msCompile"]
+    },
+    {
+      "label": "Запустить демоверсию",
+      "type": "process",
+      "command": "powershell.exe",
+      "args": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "${workspaceFolder}/scripts/start.ps1", "-Demo", "-OpenClients", "-Background"],
+      "problemMatcher": []
+    },
+    {
+      "label": "Запустить рабочую базу",
+      "type": "process",
+      "command": "powershell.exe",
+      "args": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "${workspaceFolder}/scripts/start.ps1", "-OpenClients", "-Background"],
+      "problemMatcher": []
+    },
+    {
+      "label": "Остановить локальный сервер",
+      "type": "process",
+      "command": "powershell.exe",
+      "args": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "${workspaceFolder}/scripts/start.ps1", "-Stop"],
+      "problemMatcher": []
+    }
+  ]
+}

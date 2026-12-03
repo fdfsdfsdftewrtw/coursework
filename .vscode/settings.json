@@ -1,0 +1,22 @@
+{
+  "dart.flutterSdkPath": ".tools/flutter",
+  "cmake.sourceDirectory": "${workspaceFolder}/server",
+  "cmake.configureOnOpen": false,
+  "files.exclude": {
+    "**/.local": true,
+    "**/.tools": true,
+    "**/build": true,
+    "**/.dart_tool": true,
+    "**/windows/flutter/ephemeral": true
+  },
+  "files.watcherExclude": {
+    "**/.tools/**": true,
+    "**/build/**": true,
+    "**/.dart_tool/**": true
+  },
+  "search.exclude": {
+    "**/.local": true,
+    "**/.tools": true,
+    "**/build": true
+  }
+}
